@@ -110,3 +110,15 @@ triceps 12 @ 16, 11 @ 18, 8 @ 18 · hanging knee raise 1 x 5 · side plank not r
 12 @ 45, 8 @ 50 · shoulder press 12, 10, 10 @ 10 · seated cable row SKIPPED · cable fly 12, 11, 7 @ 9 ·
 DB curl 3 x 12 @ 6 · dead bug and Pallof SKIPPED.
 **Pattern:** the knee block and the core work at the ends of sessions get skipped; main lifts get done.
+
+## Knee-safe plan, week 2 (24-27 Nov 2026) — from Garmin
+**Tue 24 Nov — Hips B (62 min, 25184054382).** SL glute bridge 3 x 10/side · leg extension 4 x 12 @ 9 (pain-free) ·
+leg curl 3 x 12 @ 18 · back extension 3 x 12 @ 5 · abduction 3 x 15 @ 41 · adduction 15 @ 27, 32, 36 ·
+seated calf 10 @ 20, 15 @ 15, 15 @ 15.
+**Thu 26 Nov — Upper A (91 min, 25205538789).** Incline DB 12, 8, 8, 8 @ 14 · T-bar row 4 x 8 @ 60 total ·
+side-lying lift 3 x 15 · lateral raise 3 x 15 @ 6 · tibialis 15, 11, 8 @ 10 · face pull 3 x 15 @ 18 ·
+hanging knee raise 15, 10, 10 · triceps 3 x 12 @ 16 · side plank 30 s. Straight-leg raise mostly not logged.
+**Fri 27 Nov — Hips A (63 min, 25215998345).** Abduction 3 x 15 @ 45 · inner-thigh lift (reps not logged) ·
+back extension 12, 5, 12 @ 5 + plank 3 x 30 s · glute bridge 15 · hip thrust 12 @ 36, 8 @ 30, 8 @ 30, 8 @ 40 ·
+leg curl 12 @ 18, 18, 23 · seated calf 3 x 12 @ 20.
+**Week 2 verdict:** every main lift done; knee pain has settled (his report 30 Nov).

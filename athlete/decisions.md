@@ -889,3 +889,17 @@ Hips A Fri 27, then Mon/Tue/Thu/Fri from 30 Nov.
   - Hips B: abduction 41 → adduction 30 → back extension 5 → SL glute bridge → leg curl 16 →
     leg extension 9 → seated calf 20.
   - Backups: garmin_backups/2026-11-27_hips{A,B}_before_reorder.json.
+- **30 Nov: strength + hypertrophy phase for the legs (his request — pain has settled).**
+  - **Progression rule (STANDING — apply it WITHOUT asking him):** double progression. Each exercise
+    has a rep range. When ALL sets reach the top of the range at a weight, the next session adds
+    weight and drops to the bottom of the range. If not, add reps at the same weight. Steps:
+    DB +2 kg; hip thrust / T-bar +5 kg; abduction/adduction +4-5 kg; leg curl +2-2.5 kg;
+    leg extension +2 kg; back extension +2.5 kg; seated calf +5 kg.
+  - **Knee rule:** knee pain above 2/10 in a set -> no increase on that exercise; leg extension goes back to 9 kg.
+  - **Every Garmin step note shows LAST / TODAY / NEXT** (e.g. "LAST 3x15 @45. TODAY 3x18 @45. At 3x20 -> 50 kg").
+    After each logged session, update the next session's notes and weights on Garmin.
+  - **Hips A and B start with a superset: hip abduction + hip adduction MACHINE** (warms the hips, no knee load).
+    Hips A side-lying inner-thigh lift replaced by the adduction machine.
+  - **Hips A = push day:** leg curl 4 x 10 @ 23 (4th set added); leg extension 3 x 12 @ 11 added near the end;
+    plank 40 s. Hips B: leg curl 3 x 12 @ 20, leg extension 4 x 12 @ 11.
+  - Upper A/B targets set from the 18-27 Nov logs. Backups: garmin_backups/2026-11-30_before_progression_*.json.
