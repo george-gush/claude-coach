@@ -903,3 +903,13 @@ Hips A Fri 27, then Mon/Tue/Thu/Fri from 30 Nov.
   - **Hips A = push day:** leg curl 4 x 10 @ 23 (4th set added); leg extension 3 x 12 @ 11 added near the end;
     plank 40 s. Hips B: leg curl 3 x 12 @ 20, leg extension 4 x 12 @ 11.
   - Upper A/B targets set from the 18-27 Nov logs. Backups: garmin_backups/2026-11-30_before_progression_*.json.
+- **30 Nov CORRECTION (his words: "you should be loading more weight", not more reps):** the
+  progression rule is now LOAD progression, not double progression. **Reps stay FIXED. All sets done at
+  the target reps -> next session adds weight. Any set missed -> same weight next time.** Never raise
+  reps as the progression. Steps: DB +2 kg; hip thrust / T-bar / pulldown / abduction / adduction /
+  seated calf +5 kg; leg curl / back extension / face pull +2.5 kg; leg extension +2 kg. Knee rule unchanged.
+  Targets now on Garmin: Hips B abd 3x15 @50, add 3x15 @36, back ext 3x12 @7.5, SL bridge 3x10 + 5 kg DB,
+  curl 3x12 @20, leg ext 4x12 @11, calf 3x15 @20. Hips A: same abd/add/back ext, hip thrust 4x8 @40,
+  curl 4x12 @23, leg ext 3x12 @11. Upper A: incline 4x8 @16, T-bar 4x8 @65, lateral 3x15 @8,
+  face pull 3x15 @20.5, triceps 3x12 @18. Upper B: pulldown 4x12 @45, shoulder press 3x10 @12,
+  DB row 3x10 @12, fly 3x12 @9, curl 3x10 @8.
