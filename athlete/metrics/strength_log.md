@@ -122,3 +122,12 @@ hanging knee raise 15, 10, 10 · triceps 3 x 12 @ 16 · side plank 30 s. Straigh
 back extension 12, 5, 12 @ 5 + plank 3 x 30 s · glute bridge 15 · hip thrust 12 @ 36, 8 @ 30, 8 @ 30, 8 @ 40 ·
 leg curl 12 @ 18, 18, 23 · seated calf 3 x 12 @ 20.
 **Week 2 verdict:** every main lift done; knee pain has settled (his report 30 Nov).
+
+## Knee-safe plan, week 3 (30 Nov - ) — from Garmin, load-progression rule
+**Mon 30 Nov — Upper B (95 min, 25244875907).** Pulldown 4 x 12 @ 45 ✔ · shoulder press 3 x 10 @ 10 (target was 12) ·
+chest-supported row 10 @ 10, 10 @ 30, 10 @ 30 (30 kg to confirm) · dead bug 10, ?, 10 · cable fly 3 x 12 @ 9 ✔ ·
+tibialis 15 @ 8, 12 @ 6, 15 @ 6 · DB curl 10, 10, 8 @ 8 · Pallof mostly not logged.
+**Wed 2 Dec — Hips B (64 min, 25265116290).** Abduction 3 x 15 @ 50 ✔ · adduction 3 x 15 @ 36 ✔ ·
+back extension 12, 12, 9 @ 7.5 · SL bridge 3 x 10/side @ 5 ✔ · leg curl 3 x 11 @ 15 (target 3 x 12 @ 20 — he dropped
+the weight; ask why) · leg extension 3 x 12 @ 14 ✔ (he went above the 11 kg target; 1st set at 11 not logged) ·
+seated calf 15, 15, 14 @ 20.

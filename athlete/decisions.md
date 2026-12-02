@@ -913,3 +913,7 @@ Hips A Fri 27, then Mon/Tue/Thu/Fri from 30 Nov.
   curl 4x12 @23, leg ext 3x12 @11. Upper A: incline 4x8 @16, T-bar 4x8 @65, lateral 3x15 @8,
   face pull 3x15 @20.5, triceps 3x12 @18. Upper B: pulldown 4x12 @45, shoulder press 3x10 @12,
   DB row 3x10 @12, fly 3x12 @9, curl 3x10 @8.
+- **2 Dec: progression applied after Upper B (30 Nov) and Hips B (2 Dec).** Next Hips B: abd 55, add 41,
+  back ext 7.5 (repeat), SL bridge 7.5 DB, leg curl 3x12 @15 (repeat), leg ext 4x12 @16, calf 20 (repeat).
+  Hips A (4 Dec): abd 55, add 41, back ext 7.5, leg ext 3x12 @14; rest unchanged. Next Upper B: pulldown 50,
+  shoulder press 12, row 3x10 @30 (confirm), fly 11, tibialis 8, curl 8 (repeat). Upper A tibialis 10 -> 8.
