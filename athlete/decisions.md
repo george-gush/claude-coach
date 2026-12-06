@@ -927,3 +927,15 @@ Hips A Fri 27, then Mon/Tue/Thu/Fri from 30 Nov.
   Next: abd 59, add 46, hip thrust 4 x 8 @ 50, Hips A curl 4 x 12 @ 25, back ext 10.
   Scheduled on Garmin: 7, 8, 10, 11, 14, 15, 17, 18 Dec (Upper B, Hips B, Upper A, Hips A).
   Cycling returns soon: easy rides only at first; no hard ride the day before a Hips day.
+- **6 Dec (later): his answers + changes.**
+  - Lower back is fine to load; his only worry is the knee. Knee load is the same on lever and barbell RDL,
+    so Hips B RDL = **barbell RDL 3 x 10 @ 40** (set 1 can be 30).
+  - **Two different leg curls (he wants variety):** Hips A = **CABLE LEG CURL** (Garmin key LEG_CURL),
+    4 x 12 @ 25. Hips B = **ISO-LATERAL KNEELING LEG CURL, each leg** (Garmin key WEIGHTED_LEG_CURL), 3 x 12 @ 15.
+    Their kg are NOT comparable — progress each on its own.
+  - Upper B "chest-supported DB row" is a ROW MACHINE: 30 kg is correct.
+  - Upper A stopped early on 3 Dec = an off day (low motivation), not pain.
+  - **Compound path (knee-safe ladder), agreed in principle:** now RDL -> then leg press short range (0-60 deg)
+    -> box squat / goblet squat to a box above parallel -> trap-bar deadlift (high handles) -> low step-ups.
+    Rule: no loaded deep knee bend (past 90 deg) and no twisting under load. Gate for each step: 3-4 weeks with
+    knee pain <= 1/10, no swelling the next day. Ask the PT before the leg press step.
