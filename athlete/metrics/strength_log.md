@@ -131,3 +131,12 @@ tibialis 15 @ 8, 12 @ 6, 15 @ 6 · DB curl 10, 10, 8 @ 8 · Pallof mostly not lo
 back extension 12, 12, 9 @ 7.5 · SL bridge 3 x 10/side @ 5 ✔ · leg curl 3 x 11 @ 15 (target 3 x 12 @ 20 — he dropped
 the weight; ask why) · leg extension 3 x 12 @ 14 ✔ (he went above the 11 kg target; 1st set at 11 not logged) ·
 seated calf 15, 15, 14 @ 20.
+**Thu 3 Dec — Upper A (59 min, 25276088633).** Incline DB 8 @ 12, 3 x 8 @ 16 · T-bar 8 @ 60, 3 x 8 @ 65 ·
+lateral raise 10, 8, 6 @ 8 (too heavy) · tibialis 15, 2 @ 6 · face pull 5 @ 20.5 · knee raise 4 — session stopped there;
+triceps and side plank not done. Straight-leg raise / side-lying lift mostly not logged.
+**Sat 5 Dec — Hips A (77 min, 25298056304).** Abduction 3 x 15 @ 54 ✔ · adduction 3 x 15 @ 41 ✔ · back extension
+12, 12, 15 @ 7.5 ✔ + plank 40 s · glute bridge 2 x 12 · hip thrust 8 @ 40, 3 x 8 @ 45 ✔ · leg curl 4 x 12 @ 23 ✔ ·
+leg extension 12 @ 14, 12 @ 18, 12 @ 18 ✔ · seated calf 1 x 10 @ 20 then stopped.
+**Progress 18 Nov -> 5 Dec:** abduction 32 -> 54 · adduction 27 -> 41 · leg curl 14 -> 23 (4 x 12) · leg extension
+9 -> 18 · hip thrust 40 ramp -> 3 x 8 @ 45 · back extension BW -> 7.5 · T-bar 60 -> 65 · incline DB 14 -> 16.
+His report 6 Dec: knee pain much lower; slight tingling now and then.

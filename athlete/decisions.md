@@ -917,3 +917,13 @@ Hips A Fri 27, then Mon/Tue/Thu/Fri from 30 Nov.
   back ext 7.5 (repeat), SL bridge 7.5 DB, leg curl 3x12 @15 (repeat), leg ext 4x12 @16, calf 20 (repeat).
   Hips A (4 Dec): abd 55, add 41, back ext 7.5, leg ext 3x12 @14; rest unchanged. Next Upper B: pulldown 50,
   shoulder press 12, row 3x10 @30 (confirm), fly 11, tibialis 8, curl 8 (repeat). Upper A tibialis 10 -> 8.
+- **6 Dec: RDL added to Hips B (his request: second glute lift on the day without hip thrusts).**
+  RDL REPLACES back extension in Hips B (both load the lower back; back extension stays in Hips A).
+  Position: right after the abd/add superset. 3 x 10, rest 90 s. **Start on the gym's LEVER (chain) RDL machine**
+  (fixed path, easier to learn the hinge); 20 kg plates to start, find a weight with 2-3 reps in reserve, log it.
+  Move to barbell RDL in about 3-4 weeks when the hinge is solid (barbell kg are not comparable to the machine).
+  Other changes: Hips B leg curl 3 x 12 @ 23 (same machine as Hips A); leg extension 18 kg both days
+  (knee rule now: pain > 2/10 -> back to 14 kg); lateral raise 8 kg failed -> 7 kg; tibialis 6 kg.
+  Next: abd 59, add 46, hip thrust 4 x 8 @ 50, Hips A curl 4 x 12 @ 25, back ext 10.
+  Scheduled on Garmin: 7, 8, 10, 11, 14, 15, 17, 18 Dec (Upper B, Hips B, Upper A, Hips A).
+  Cycling returns soon: easy rides only at first; no hard ride the day before a Hips day.
