@@ -140,3 +140,12 @@ leg extension 12 @ 14, 12 @ 18, 12 @ 18 ✔ · seated calf 1 x 10 @ 20 then stop
 **Progress 18 Nov -> 5 Dec:** abduction 32 -> 54 · adduction 27 -> 41 · leg curl 14 -> 23 (4 x 12) · leg extension
 9 -> 18 · hip thrust 40 ramp -> 3 x 8 @ 45 · back extension BW -> 7.5 · T-bar 60 -> 65 · incline DB 14 -> 16.
 His report 6 Dec: knee pain much lower; slight tingling now and then.
+
+## Knee-safe plan, week 4 (7 Dec - )
+**Mon 7 Dec — Upper B (92 min, 25321909108).** Pulldown 10 @ 45, 8 @ 54, 8 @ 50, 8 @ 45 (target 4 x 12 @ 50 missed) ·
+shoulder press 3 x 10 @ 12 ✔ · row machine 10 @ 30, 2 x 10 @ 40 · dead bug 3 x 20 ✔ · cable fly 12, 12, 10 @ 10 ·
+tibialis 12, 12 @ 6 · DB curl 3 x 10 @ 8 ✔ · Pallof not logged.
+**Tue 8 Dec — Hips B (66 min, 25332121875).** Abduction 3 x 15 @ 59 ✔ · adduction 3 x 15 @ 45 ✔ · **barbell RDL
+3 x 10 @ 40 ✔ (first time)** · SL bridge 3 x 10/side @ 8 ✔ · iso-lateral kneeling leg curl 9, 8 @ 15 (stopped: too much
+after RDL) · leg extension 4 x 12 @ 18 ✔ · seated calf machine: knee did not feel right -> stopped; he did
+**single-leg wall calf raise, 10 kg KB, 2 x 12 each leg** instead.

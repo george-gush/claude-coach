@@ -83,3 +83,7 @@ Left is also the injured knee side. Coach view: the link to the meniscus is plau
 proven. Plan: PT/podiatrist gait and foot check; foot, calf and hip strength; compare left and
 right on single-leg tests; decide on insoles with a professional (he mentioned cycling insoles).
 Knee 16 Nov: "better today". Still no running until the PT has examined it.
+- **8 Dec:** the SEATED calf raise machine made the left knee "not feel right" (pad sits on the lower thigh, close to
+  the knee). He stopped and did single-leg wall calf raises with a 10 kg KB, 2 x 12 each leg, with no problem.
+  Seated calf machine REMOVED from both Hips days. Standing single-leg KB calf raise is OK for now
+  (earlier, 29 Oct-era standing calf raise pressed the knee; this version did not — watch it).

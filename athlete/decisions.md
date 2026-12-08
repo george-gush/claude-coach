@@ -939,3 +939,8 @@ Hips A Fri 27, then Mon/Tue/Thu/Fri from 30 Nov.
     -> box squat / goblet squat to a box above parallel -> trap-bar deadlift (high handles) -> low step-ups.
     Rule: no loaded deep knee bend (past 90 deg) and no twisting under load. Gate for each step: 3-4 weeks with
     knee pain <= 1/10, no swelling the next day. Ask the PT before the leg press step.
+- **8 Dec:** (1) Hips B iso-lateral kneeling leg curl cut to **2 sets** (his call: RDL + 3 curl sets is too much
+  hamstring on one day). Hips A cable leg curl stays 4 x 12. (2) Seated calf raise replaced on BOTH Hips days by
+  **single-leg wall calf raise with KB, 2 x 12 each leg @ 12** (knee did not like the seated machine).
+  (3) Progressed: abd 64, add 50, RDL 45, SL bridge 10, leg ext 20 (both days), shoulder press 14, row machine 40,
+  DB curl 10. Pulldown and cable fly repeat (missed).
