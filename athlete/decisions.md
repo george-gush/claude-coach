@@ -944,3 +944,8 @@ Hips A Fri 27, then Mon/Tue/Thu/Fri from 30 Nov.
   **single-leg wall calf raise with KB, 2 x 12 each leg @ 12** (knee did not like the seated machine).
   (3) Progressed: abd 64, add 50, RDL 45, SL bridge 10, leg ext 20 (both days), shoulder press 14, row machine 40,
   DB curl 10. Pulldown and cable fly repeat (missed).
+- **14 Dec: missed Upper A (10 Dec) and Hips A (11 Dec)** — he was away (Liwa, Dubai), no gym 9-13 Dec.
+  Decision: **shift, do not skip.** The last sessions were B, so A is due (Hips A = hip thrust, back extension,
+  cable leg curl — not done since 5 Dec). New weekly order: **Mon Upper A, Tue Hips A, Thu Upper B, Fri Hips B.**
+  No extra catch-up sessions. Loads unchanged after 6 days off; first set can be lighter.
+  Garmin: 14/15/17/18 Dec and 21/22/24/25 Dec scheduled in that order; stale 10/11 Dec entries removed.
