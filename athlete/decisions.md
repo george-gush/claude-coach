@@ -949,3 +949,5 @@ Hips A Fri 27, then Mon/Tue/Thu/Fri from 30 Nov.
   cable leg curl — not done since 5 Dec). New weekly order: **Mon Upper A, Tue Hips A, Thu Upper B, Fri Hips B.**
   No extra catch-up sessions. Loads unchanged after 6 days off; first set can be lighter.
   Garmin: 14/15/17/18 Dec and 21/22/24/25 Dec scheduled in that order; stale 10/11 Dec entries removed.
+- **14 Dec (his preference, STANDING): Hips first, Upper second.** Weekly order: **Mon Hips A, Tue Upper A,
+  Thu Hips B, Fri Upper B.** Garmin rescheduled for 14/15/17/18 and 21/22/24/25 Dec.
