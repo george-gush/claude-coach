@@ -149,3 +149,12 @@ tibialis 12, 12 @ 6 · DB curl 3 x 10 @ 8 ✔ · Pallof not logged.
 3 x 10 @ 40 ✔ (first time)** · SL bridge 3 x 10/side @ 8 ✔ · iso-lateral kneeling leg curl 9, 8 @ 15 (stopped: too much
 after RDL) · leg extension 4 x 12 @ 18 ✔ · seated calf machine: knee did not feel right -> stopped; he did
 **single-leg wall calf raise, 10 kg KB, 2 x 12 each leg** instead.
+
+## Week of 14 Dec (from Garmin; he did not report these sessions)
+**Mon 14 Dec — Hips A (85 min, 25392870804).** Abduction 3 x 15 @ 64 ✔ · adduction 3 x 15 @ 50 ✔ · back extension
+4, 8, 11 @ 10 + plank 40 s · glute bridge 2 x 12 · hip thrust 3 x 8 @ 50 (4th set 0) · cable leg curl 12 @ 23,
+12 @ 27, 8 @ 27 · leg extension 12 @ 23, 2 x 12 @ 20 · SL KB calf raise 2 x 12 @ 12 ✔. Sauna after.
+**Tue 15 Dec — Upper B (72 min, 25402907751).** Not yet read set by set. (Upper A was not done this week.)
+**Thu 17 Dec — Hips B (71 min, 25423997064).** Abduction 3 x 15 @ 50 (below the 64 of Monday) · adduction 3 x 15 @ 50 ✔ ·
+RDL 3 x 8 @ 45 (target 10) · SL bridge 3 x 10/side @ 10 ✔ · kneeling leg curl 11, 9 @ 15 · leg extension
+4 x 12 @ 20 ✔ · calf raise not logged.

@@ -951,3 +951,8 @@ Hips A Fri 27, then Mon/Tue/Thu/Fri from 30 Nov.
   Garmin: 14/15/17/18 Dec and 21/22/24/25 Dec scheduled in that order; stale 10/11 Dec entries removed.
 - **14 Dec (his preference, STANDING): Hips first, Upper second.** Weekly order: **Mon Hips A, Tue Upper A,
   Thu Hips B, Fri Upper B.** Garmin rescheduled for 14/15/17/18 and 21/22/24/25 Dec.
+- **21 Dec: progression applied from 14-17 Dec.** Hips A today: abd 69, add 55, back ext 3 x 12 @ 10 (repeat),
+  hip thrust 4 x 8 @ 50 (repeat), cable curl 4 x 12 @ 25 (repeat), leg ext 3 x 12 @ 22, SL calf 2 x 12 @ 14.
+  Hips B (24 Dec): abd 69, add 55, RDL 3 x 10 @ 45 (repeat), SL bridge 12.5, kneeling curl 2 x 12 @ 15 (repeat),
+  leg ext 4 x 12 @ 22, calf 14. Knee rule for leg ext now: pain > 2/10 -> back to 18 kg.
+  Upper A last done 3 Dec (missed 15 Dec; he did Upper B that day). Stale 15/18 Dec calendar entries removed.
