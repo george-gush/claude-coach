@@ -956,3 +956,9 @@ Hips A Fri 27, then Mon/Tue/Thu/Fri from 30 Nov.
   Hips B (24 Dec): abd 69, add 55, RDL 3 x 10 @ 45 (repeat), SL bridge 12.5, kneeling curl 2 x 12 @ 15 (repeat),
   leg ext 4 x 12 @ 22, calf 14. Knee rule for leg ext now: pain > 2/10 -> back to 18 kg.
   Upper A last done 3 Dec (missed 15 Dec; he did Upper B that day). Stale 15/18 Dec calendar entries removed.
+- **21 Dec (his answers):** (1) Hip abduction: he now uses the OTHER abduction machine (better). The 50 kg on 17 Dec
+  was that machine; kg are not comparable with the old one. Both Hips days: new machine, 3 x 15 @ 55.
+  (2) **Plank removed from Hips A** — he does not do it. Back extension now a straight set (3 x 12 @ 10).
+  (3) He says he did NOT do Upper B on 15 Dec, but Garmin has an activity named "Knee-safe 3 — Upper B"
+  (25402907751) with real-looking sets (shoulder press 10 @ 12, 10 @ 14, 8 @ 14; row 3 x 8 @ 35; fly 12, 12, 10 @ 10;
+  curl 10 @ 8, 10 @ 10, 7 @ 10). Asked him; Upper B targets NOT progressed from it until he confirms.
