@@ -962,3 +962,7 @@ Hips A Fri 27, then Mon/Tue/Thu/Fri from 30 Nov.
   (3) He says he did NOT do Upper B on 15 Dec, but Garmin has an activity named "Knee-safe 3 — Upper B"
   (25402907751) with real-looking sets (shoulder press 10 @ 12, 10 @ 14, 8 @ 14; row 3 x 8 @ 35; fly 12, 12, 10 @ 10;
   curl 10 @ 8, 10 @ 10, 7 @ 10). Asked him; Upper B targets NOT progressed from it until he confirms.
+- **Shared progression rule (confirmed 21 Dec):** an exercise on the SAME machine in Hips A and Hips B shares one
+  progression — the latest session on either day sets the next weight for both. Shared: hip abduction (new machine),
+  hip adduction, leg extension, SL KB calf raise. Separate: cable leg curl (A) vs iso-lateral kneeling leg curl (B);
+  hip thrust, back extension, glute bridge (A only); RDL, SL glute bridge (B only).
